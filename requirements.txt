@@ -1,0 +1,5 @@
+bedrock-agentcore==1.9.0
+boto3==1.43.6
+mcp==1.27.1
+openai==2.36.0
+strands-agents==1.39.0
